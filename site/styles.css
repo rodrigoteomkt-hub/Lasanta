@@ -86,7 +86,7 @@ body{
 /* =====================================================================
    NAV
    ===================================================================== */
-.nav{position:fixed;top:0;left:0;right:0;z-index:1000;transition:background-color .5s var(--ease),box-shadow .5s var(--ease),backdrop-filter .5s}
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding-top:env(safe-area-inset-top,0px);transition:background-color .5s var(--ease),box-shadow .5s var(--ease),backdrop-filter .5s}
 .nav__inner{max-width:var(--wrap);margin-inline:auto;padding:1.6rem var(--gutter);display:flex;align-items:center;gap:1.5rem;transition:padding .5s var(--ease)}
 .nav__spacer{flex:1 1 0}
 .nav__links{flex:0 0 auto;display:flex;justify-content:center;gap:clamp(1.6rem,2.6vw,2.9rem)}
